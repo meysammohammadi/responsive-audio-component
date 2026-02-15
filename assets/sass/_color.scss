@@ -1,0 +1,27 @@
+body {
+  background-color: var(--bd-color);
+  color: var(--txt-color);
+}
+
+/////////////////////////////////////////////
+// background color for component background
+.component {
+    background-color: var(--bg-color);
+}
+/////////////////////////////////////////////
+// foreground color for items
+.item-shell {
+    background-color: var(--fg-color);
+}
+/////////////////////////////////////////////
+// scroll colors
+.item-body::-webkit-scrollbar {
+    background-color: transparent;
+}
+.item-body::-webkit-scrollbar-button {
+    background-color: transparent;
+}
+.item-body::-webkit-scrollbar-thumb {
+    background-color: var(--scroll-color);
+}
+/////////////////////////////////////////////

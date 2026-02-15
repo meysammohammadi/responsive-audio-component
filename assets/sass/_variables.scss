@@ -1,0 +1,67 @@
+///////////////////////////
+// NOTE: No css rules here. We only @use in style.scss file
+// font variables
+$remSize: 15;
+
+$fontFamily: "Myriad Pro";
+$lineHeight: 1.5rem;
+$wordSpacing: 0.1cap;
+
+// accent color variables
+$hsl-hue: 240;
+$hsl-saturation: 40%;
+
+// theme flag
+$darkTheme: true;
+
+$dark-theme: (
+  "bodyColor": #202020,
+  "bgColor": #333333,
+  "fgColor": #8883,
+  "txtColor": #f3f3f3,
+  "highlightColor": #8885,
+  "scrollColor": #88888875,
+);
+$light-theme: (
+  "bodyColor": #e3e3e3,
+  "bgColor": #d8d8d8,
+  "fgColor": #f1f1f17d,
+  "txtColor": #4a4a4a,
+  "highlightColor": #efefef,
+  "scrollColor": #82828277,
+);
+
+// ⭐ mixin - font-styles
+@mixin font-styles {
+  --rem-size: #{$remSize}px;
+  --font-family: #{$fontFamily};
+  --line-height: #{$lineHeight};
+  --word-spacing: #{$wordSpacing};
+}
+
+// ⭐ mixin - themes
+@mixin theme-color {
+  @if $darkTheme {
+    --bd-color: #{map-get($dark-theme, "bodyColor")};
+    --bg-color: #{map-get($dark-theme, "bgColor")};
+    --fg-color: #{map-get($dark-theme, "fgColor")};
+    --txt-color: #{map-get($dark-theme, "txtColor")};
+    --highlight-color: #{map-get($dark-theme, "highlightColor")};
+    --scroll-color: #{map-get($dark-theme, "scrollColor")};
+  } @else {
+    --bd-color: #{map-get($light-theme, "bodyColor")};
+    --bg-color: #{map-get($light-theme, "bgColor")};
+    --fg-color: #{map-get($light-theme, "fgColor")};
+    --txt-color: #{map-get($light-theme, "txtColor")};
+    --highlight-color: #{map-get($light-theme, "highlightColor")};
+    --scroll-color: #{map-get($light-theme, "scrollColor")};
+  }
+}
+
+// ⭐ mixin - accent colors
+@mixin accent-colors {
+  --hsl-hue: #{$hsl-hue};
+  --hsl-saturation: #{$hsl-saturation};
+  --accent-bg: hsla(var(--hsl-hue), var(--hsl-saturation), 45%, 1);
+  --accent-fg: hsla(var(--hsl-hue), var(--hsl-saturation), 60%, 1);
+}

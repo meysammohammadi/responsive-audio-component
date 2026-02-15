@@ -1,0 +1,70 @@
+.song-info {
+  // spacing
+  width: 100%;
+  // height: 100%;
+}
+
+// width over 460 and height over 200
+.w-max620.h-max200 .song-info {
+  // positioning
+  top: 0;
+
+  // spacing
+  width: 65%;
+  // height controlled by js
+}
+
+.w-max100 .song-info {
+  // spacing
+  width: 100%;
+  height: 100%;
+}
+
+
+.song-info .item-content {
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+.song-info .item-shell {
+  background-color: transparent;
+  padding-right: 0 !important;
+}
+.song-info .item-shell .item-body {
+  padding-right: 0 !important;
+}
+
+.song-info .item-content {
+  // layout
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+}
+
+.song-info .top {
+  flex-grow: 1;
+}
+.song-info .bottom {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.song-info .bottom .artwork {
+  width: 6rem;
+  width: clamp(6rem, 8vw, 8rem);
+  height: 6rem;
+  height: clamp(6rem, 8vw, 8rem);
+  aspect-ratio: 1 / 1;
+
+  border-radius: 0.5rem;
+  background-color: var(--fg-color);
+}
+
+.song-info .bottom .title {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}

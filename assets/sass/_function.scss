@@ -1,0 +1,6 @@
+@use "variables" as variables;
+
+// px to rem convertor
+@function px2rem($px) {
+  @return $px / variables.$remSize * 1rem;
+}
